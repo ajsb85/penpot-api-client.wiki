@@ -6,7 +6,7 @@ This table provides a comprehensive comparison of the RPC commands available in 
 * **❌**: Not Found / Not Implemented
 * **-**: Not Applicable
 
-### User & Authentication Commands
+## User & Authentication Commands
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
 | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -31,7 +31,7 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `verify-token` | ✅ | ✅ | ✅ | `src/commands/auth.ts` | - |
 | `get-notifications` | ✅ | ✅ | ✅ | `src/commands/user.ts` | - |
 
-### Team Commands
+## Team Commands
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
 | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -54,7 +54,7 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `create-team-access-request`| ✅ | ✅ | ✅ | `src/commands/teams.ts` | - |
 | `get-team-stats` | ✅ | ✅ | ✅ | `src/commands/teams.ts` | - |
 
-### Project & Folder Commands
+## Project & Folder Commands
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
 | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -69,7 +69,7 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `move-project` | ✅ | ✅ | ✅ | `src/commands/projects.ts` | - |
 | `update-project-pin` | ✅ | ✅ | ✅ | `src/commands/projects.ts` | - |
 
-### File Commands
+## File Commands
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
 | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -88,7 +88,7 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `set-file-shared` | ✅ | ✅ | ✅ | `src/commands/files.ts` | - |
 | `clone-template` | ✅ | ✅ | ✅ | `src/commands/files.ts` | - |
 
-### File Content & Revisions
+## File Content & Revisions
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
 | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -106,7 +106,7 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `update-temp-file` | ✅ | ✅ | ✅ | `src/commands/file-content.ts` | - |
 | `persist-temp-file` | ✅ | ✅ | ✅ | `src/commands/file-content.ts` | - |
 
-### File Libraries & Assets
+## File Libraries & Assets
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
 | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -125,7 +125,7 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `update-file-library-sync-status`| ✅ | ✅ | ✅ | `src/commands/libraries.ts` | - |
 | `ignore-file-library-sync-status`| ✅ | ✅ | ✅ | `src/commands/libraries.ts` | - |
 
-### Comment Commands
+## Comment Commands
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
 | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -144,7 +144,7 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `get-unread-comment-threads`| ✅ | ✅ | ✅ | `src/commands/comments.ts` | - |
 | `get-profiles-for-file-comments`| ✅ | ✅ | ✅ | `src/commands/comments.ts` | - |
 
-### Font Commands
+## Font Commands
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
 | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -154,7 +154,7 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `update-font` | ✅ | ✅ | ✅ | `src/commands/fonts.ts` | - |
 | `delete-font-variant` | ✅ | ✅ | ✅ | `src/commands/fonts.ts` | - |
 
-### Webhook Commands
+## Webhook Commands
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
 | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -163,7 +163,7 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `update-webhook` | ✅ | ✅ | ✅ | `src/commands/webhooks.ts` | - |
 | `delete-webhook` | ✅ | ✅ | ✅ | `src/commands/webhooks.ts` | `advanced_example.ts` |
 
-### System & Generic Commands
+## System & Generic Commands
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
 | :--- | :---: | :---: | :---: | :--- | :--- |
