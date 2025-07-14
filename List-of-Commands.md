@@ -23,8 +23,6 @@
 | `verify-token` | Verifies a generic token (e.g., for email verification). |
 | `get-notifications` | Fetches user notifications. |
 
----
-
 ## Team Commands
 
 | Command Name | Description & Purpose |
@@ -48,8 +46,6 @@
 | `create-team-access-request`| Allows a user to request access to a private team. |
 | `get-team-stats` | Retrieves statistics for a team. |
 
----
-
 ## Project & Folder Commands
 
 | Command Name | Description & Purpose |
@@ -64,8 +60,6 @@
 | `get-all-projects` | Retrieves all projects a user has access to. |
 | `move-project` | Moves a project to a different team. |
 | `update-project-pin` | Pins or unpins a project for a user. |
-
----
 
 ## File Commands
 
@@ -86,8 +80,6 @@
 | `set-file-shared` | Sets the sharing properties of a file. |
 | `clone-template` | Creates a new file from a template. |
 
----
-
 ## File Content & Revisions
 
 | Command Name | Description & Purpose |
@@ -105,8 +97,6 @@
 | `create-temp-file` | Creates a temporary file that can be persisted later. |
 | `update-temp-file` | Updates a temporary file. |
 | `persist-temp-file` | Converts a temporary file into a permanent file. |
-
----
 
 ## File Libraries & Assets
 
@@ -127,8 +117,6 @@
 | `update-file-library-sync-status`| Updates the sync status of a library within a file. |
 | `ignore-file-library-sync-status`| Ignores the sync status for a library. |
 
----
-
 ## Comment Commands
 
 | Command Name | Description & Purpose |
@@ -148,8 +136,6 @@
 | `get-unread-comment-threads`| Retrieves all unread comment threads for the user. |
 | `get-profiles-for-file-comments`| Gets user profiles for all commenters in a file. |
 
----
-
 ## Font Commands
 
 | Command Name | Description & Purpose |
@@ -160,8 +146,6 @@
 | `update-font` | Updates properties of a font family. |
 | `delete-font-variant` | Deletes a specific font variant. |
 
----
-
 ## Webhook Commands
 
 | Command Name | Description & Purpose |
@@ -170,8 +154,6 @@
 | `create-webhook` | Creates a new webhook. |
 | `update-webhook` | Updates an existing webhook. |
 | `delete-webhook` | Deletes a webhook. |
-
----
 
 ## System & Generic Commands
 
