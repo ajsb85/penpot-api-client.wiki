@@ -1,4 +1,4 @@
-### User & Authentication Commands
+## User & Authentication Commands
 
 | Command Name | Description & Purpose |
 | :--- | :--- |
@@ -25,7 +25,7 @@
 
 ---
 
-### Team Commands
+## Team Commands
 
 | Command Name | Description & Purpose |
 | :--- | :--- |
@@ -50,7 +50,7 @@
 
 ---
 
-### Project & Folder Commands
+## Project & Folder Commands
 
 | Command Name | Description & Purpose |
 | :--- | :--- |
@@ -67,7 +67,7 @@
 
 ---
 
-### File Commands
+## File Commands
 
 | Command Name | Description & Purpose |
 | :--- | :--- |
@@ -88,7 +88,7 @@
 
 ---
 
-### File Content & Revisions
+## File Content & Revisions
 
 | Command Name | Description & Purpose |
 | :--- | :--- |
@@ -108,7 +108,7 @@
 
 ---
 
-### File Libraries & Assets
+## File Libraries & Assets
 
 | Command Name | Description & Purpose |
 | :--- | :--- |
@@ -129,7 +129,7 @@
 
 ---
 
-### Comment Commands
+## Comment Commands
 
 | Command Name | Description & Purpose |
 | :--- | :--- |
@@ -150,7 +150,7 @@
 
 ---
 
-### Font Commands
+## Font Commands
 
 | Command Name | Description & Purpose |
 | :--- | :--- |
@@ -162,7 +162,7 @@
 
 ---
 
-### Webhook Commands
+## Webhook Commands
 
 | Command Name | Description & Purpose |
 | :--- | :--- |
@@ -173,7 +173,7 @@
 
 ---
 
-### System & Generic Commands
+## System & Generic Commands
 
 | Command Name | Description & Purpose |
 | :--- | :--- |
