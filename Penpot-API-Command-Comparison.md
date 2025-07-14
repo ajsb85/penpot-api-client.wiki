@@ -1,11 +1,10 @@
 This table provides a comprehensive comparison of the RPC commands available in the Penpot API, cross-referencing the OpenAPI specification, backend source code, and the current TypeScript client implementation.
 
 **Legend:**
+
 * **✅**: Present / Implemented
 * **❌**: Not Found / Not Implemented
 * **-**: Not Applicable
-
----
 
 ### User & Authentication Commands
 
@@ -32,8 +31,6 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `verify-token` | ✅ | ✅ | ✅ | `src/commands/auth.ts` | - |
 | `get-notifications` | ✅ | ✅ | ✅ | `src/commands/user.ts` | - |
 
----
-
 ### Team Commands
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
@@ -57,8 +54,6 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `create-team-access-request`| ✅ | ✅ | ✅ | `src/commands/teams.ts` | - |
 | `get-team-stats` | ✅ | ✅ | ✅ | `src/commands/teams.ts` | - |
 
----
-
 ### Project & Folder Commands
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
@@ -73,8 +68,6 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `get-all-projects` | ✅ | ✅ | ✅ | `src/commands/projects.ts` | - |
 | `move-project` | ✅ | ✅ | ✅ | `src/commands/projects.ts` | - |
 | `update-project-pin` | ✅ | ✅ | ✅ | `src/commands/projects.ts` | - |
-
----
 
 ### File Commands
 
@@ -95,8 +88,6 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `set-file-shared` | ✅ | ✅ | ✅ | `src/commands/files.ts` | - |
 | `clone-template` | ✅ | ✅ | ✅ | `src/commands/files.ts` | - |
 
----
-
 ### File Content & Revisions
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
@@ -114,8 +105,6 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `create-temp-file` | ✅ | ✅ | ✅ | `src/commands/file-content.ts` | - |
 | `update-temp-file` | ✅ | ✅ | ✅ | `src/commands/file-content.ts` | - |
 | `persist-temp-file` | ✅ | ✅ | ✅ | `src/commands/file-content.ts` | - |
-
----
 
 ### File Libraries & Assets
 
@@ -136,8 +125,6 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `update-file-library-sync-status`| ✅ | ✅ | ✅ | `src/commands/libraries.ts` | - |
 | `ignore-file-library-sync-status`| ✅ | ✅ | ✅ | `src/commands/libraries.ts` | - |
 
----
-
 ### Comment Commands
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
@@ -157,8 +144,6 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `get-unread-comment-threads`| ✅ | ✅ | ✅ | `src/commands/comments.ts` | - |
 | `get-profiles-for-file-comments`| ✅ | ✅ | ✅ | `src/commands/comments.ts` | - |
 
----
-
 ### Font Commands
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
@@ -169,8 +154,6 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `update-font` | ✅ | ✅ | ✅ | `src/commands/fonts.ts` | - |
 | `delete-font-variant` | ✅ | ✅ | ✅ | `src/commands/fonts.ts` | - |
 
----
-
 ### Webhook Commands
 
 | Command Name | OpenAPI | Backend | Client Implemented | Implementation File | Example File |
@@ -179,8 +162,6 @@ This table provides a comprehensive comparison of the RPC commands available in 
 | `create-webhook` | ✅ | ✅ | ✅ | `src/commands/webhooks.ts` | `advanced_example.ts` |
 | `update-webhook` | ✅ | ✅ | ✅ | `src/commands/webhooks.ts` | - |
 | `delete-webhook` | ✅ | ✅ | ✅ | `src/commands/webhooks.ts` | `advanced_example.ts` |
-
----
 
 ### System & Generic Commands
 
